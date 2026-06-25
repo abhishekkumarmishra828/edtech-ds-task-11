@@ -1,0 +1,137 @@
+{
+  "algorithm": "Manual PCA using covariance eigen decomposition",
+  "dataset": "Wine",
+  "features": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols",
+    "proanthocyanins",
+    "color_intensity",
+    "hue",
+    "od280_od315",
+    "proline"
+  ],
+  "rows": 45,
+  "original_feature_count": 13,
+  "components_for_90_percent_variance": 2,
+  "pc1_variance_ratio": 0.5709397096403503,
+  "pc2_variance_ratio": 0.41916671794895016,
+  "pc1_pc2_cumulative_variance": 0.9901064275893006,
+  "scaler": {
+    "mean": {
+      "alcohol": 13.226444444444443,
+      "malic_acid": 1.9855555555555555,
+      "ash": 2.117555555555555,
+      "alcalinity_of_ash": 16.297777777777778,
+      "magnesium": 103.84444444444445,
+      "total_phenols": 2.038,
+      "flavanoids": 1.4753333333333334,
+      "nonflavanoid_phenols": 0.37800000000000006,
+      "proanthocyanins": 1.2477777777777779,
+      "color_intensity": 5.150666666666667,
+      "hue": 0.9071111111111111,
+      "od280_od315": 2.491333333333333,
+      "proline": 757.5111111111111
+    },
+    "std": {
+      "alcohol": 0.7219115229123166,
+      "malic_acid": 0.891738764824855,
+      "ash": 0.43636964735852385,
+      "alcalinity_of_ash": 4.0616082687028126,
+      "magnesium": 15.675820808643207,
+      "total_phenols": 0.6459982800114701,
+      "flavanoids": 1.1315311160841608,
+      "nonflavanoid_phenols": 0.12130036182047348,
+      "proanthocyanins": 0.7329904922496574,
+      "color_intensity": 2.3666989669157332,
+      "hue": 0.18343175809151263,
+      "od280_od315": 0.9444024565829973,
+      "proline": 230.474642830083
+    }
+  },
+  "explained_variance": [
+    {
+      "component": 1,
+      "eigenvalue": 7.590902957718295,
+      "explained_variance_ratio": 0.5709397096403503,
+      "cumulative_variance_ratio": 0.5709397096403503
+    },
+    {
+      "component": 2,
+      "eigenvalue": 5.573012045457633,
+      "explained_variance_ratio": 0.41916671794895016,
+      "cumulative_variance_ratio": 0.9901064275893006
+    },
+    {
+      "component": 3,
+      "eigenvalue": 0.0741805965218219,
+      "explained_variance_ratio": 0.005579395293948998,
+      "cumulative_variance_ratio": 0.9956858228832496
+    },
+    {
+      "component": 4,
+      "eigenvalue": 0.035748697226094354,
+      "explained_variance_ratio": 0.0026887909024754728,
+      "cumulative_variance_ratio": 0.998374613785725
+    },
+    {
+      "component": 5,
+      "eigenvalue": 0.012057406426282747,
+      "explained_variance_ratio": 0.0009068818508657109,
+      "cumulative_variance_ratio": 0.9992814956365907
+    },
+    {
+      "component": 6,
+      "eigenvalue": 0.003542688226730868,
+      "explained_variance_ratio": 0.0002664586016686465,
+      "cumulative_variance_ratio": 0.9995479542382594
+    },
+    {
+      "component": 7,
+      "eigenvalue": 0.003262851775586684,
+      "explained_variance_ratio": 0.0002454110737193403,
+      "cumulative_variance_ratio": 0.9997933653119787
+    },
+    {
+      "component": 8,
+      "eigenvalue": 0.001126547514726158,
+      "explained_variance_ratio": 8.473177888538625e-05,
+      "cumulative_variance_ratio": 0.9998780970908641
+    },
+    {
+      "component": 9,
+      "eigenvalue": 0.0007127646309130494,
+      "explained_variance_ratio": 5.3609647453289185e-05,
+      "cumulative_variance_ratio": 0.9999317067383173
+    },
+    {
+      "component": 10,
+      "eigenvalue": 0.0003915476534381546,
+      "explained_variance_ratio": 2.9449738036374025e-05,
+      "cumulative_variance_ratio": 0.9999611564763538
+    },
+    {
+      "component": 11,
+      "eigenvalue": 0.0002499538404996007,
+      "explained_variance_ratio": 1.8799946977747748e-05,
+      "cumulative_variance_ratio": 0.9999799564233315
+    },
+    {
+      "component": 12,
+      "eigenvalue": 0.00015542942852680796,
+      "explained_variance_ratio": 1.169041855586248e-05,
+      "cumulative_variance_ratio": 0.9999916468418873
+    },
+    {
+      "component": 13,
+      "eigenvalue": 0.00011105903399877195,
+      "explained_variance_ratio": 8.353158112728147e-06,
+      "cumulative_variance_ratio": 1.0
+    }
+  ]
+}

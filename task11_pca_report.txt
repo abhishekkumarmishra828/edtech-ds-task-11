@@ -1,0 +1,75 @@
+Edutech Solution Data Science Internship - Task 11
+==========================================================
+
+Task: Principal Component Analysis (PCA) using Wine Dataset
+
+1. Dataset Shape
+Rows: 45
+Original feature columns: 13
+
+2. Missing Values
+sample_id               0
+wine_class              0
+alcohol                 0
+malic_acid              0
+ash                     0
+alcalinity_of_ash       0
+magnesium               0
+total_phenols           0
+flavanoids              0
+nonflavanoid_phenols    0
+proanthocyanins         0
+color_intensity         0
+hue                     0
+od280_od315             0
+proline                 0
+
+3. Class Distribution
+wine_class
+class_1    15
+class_2    15
+class_3    15
+
+4. Explained Variance
+ component  eigenvalue  explained_variance_ratio  cumulative_variance_ratio
+         1    7.590903                  0.570940                   0.570940
+         2    5.573012                  0.419167                   0.990106
+         3    0.074181                  0.005579                   0.995686
+         4    0.035749                  0.002689                   0.998375
+         5    0.012057                  0.000907                   0.999281
+         6    0.003543                  0.000266                   0.999548
+         7    0.003263                  0.000245                   0.999793
+         8    0.001127                  0.000085                   0.999878
+PC1 variance ratio: 0.5709
+PC2 variance ratio: 0.4192
+PC1 + PC2 cumulative variance: 0.9901
+Components needed for 90% variance: 2
+
+5. Top Absolute Feature Loadings
+PC1:
+proanthocyanins    0.363174
+proline            0.362055
+flavanoids         0.361766
+magnesium          0.359606
+od280_od315        0.359015
+PC2:
+malic_acid              0.425954
+alcalinity_of_ash       0.425516
+color_intensity         0.410644
+hue                     0.371709
+nonflavanoid_phenols    0.354117
+
+6. Interpretation
+- PCA reduced 13 original wine features into principal components.
+- PC1 captures the largest variance direction in the standardized data.
+- PC1 and PC2 together provide a compact 2D view of class separation.
+- Explained variance ratio shows how much information each component preserves.
+
+7. Output Files
+outputs/transformed_wine_pca.csv
+outputs/explained_variance.csv
+outputs/pca_components.csv
+outputs/variance_plot.svg
+outputs/pca_2d_visualization.svg
+outputs/pca_model_summary.json
+outputs/task11_pca_report.txt
